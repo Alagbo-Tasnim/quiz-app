@@ -1,0 +1,90 @@
+body {
+    background: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+
+.quiz-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px whitesmoke;
+    width: 400px;
+    max-width: 90%;
+    padding: 20px;
+}
+
+.quiz-header {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+.one {
+    background: red;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+.two {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.one:hover {
+    background: darkred;
+}
+
+.two:hover {
+    background: darkblue;
+}
+
+.progress-container {
+    background: black;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 15px;
+    margin-bottom: 10px;
+}
+
+#progress-bar {
+    background: green;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#progress-text {
+    font-size: 14px;
+    text-align: right;
+    margin-bottom: 15px;
+    color: black;
+}
