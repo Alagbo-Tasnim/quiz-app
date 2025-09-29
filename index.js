@@ -17,10 +17,10 @@ const quizData = [{
     },
     {
         question: "What class of food does beans belong to?",
-        a: "Carbohydrate",
+        a: "Protein",
         b: "Water",
         c: "Fat and oil",
-        d: "Protein",
+        d: "Carbohydrate",
         correct: "d", // <-- can be "d" OR 3
     },
     {
